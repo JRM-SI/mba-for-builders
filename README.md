@@ -4,7 +4,7 @@ git clone your MBA. Free, open source, zero tuition.
 
 A 12-week business course for developers, founders and indie hackers. It is written in plain language and built around your own project.
 
-> **Status: early days.** The outline is in place, but the modules are not written yet. Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Status: early days.** The outline is in place and the first module, [Creating value](weeks/01-how-businesses-work/01-creating-value.md), is in draft. The rest are not written yet. Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How it works
 
