@@ -72,6 +72,6 @@ Keep this page. It's what you'll take away from week 1, and you'll use it again 
 
 ## Best resource
 
-**[Theory of Constraints](https://www.leanproduction.com/theory-of-constraints/) from Lean Production** (free guide)
+**[Theory of Constraints in Colour](https://hackernoon.com/theory-of-constraints-in-colour-187291015327) by Andrey Salomatin** (free article)
 
-It lays out a five-step routine for finding a bottleneck, fixing it and moving on to the next. Read "Core Concept" and "The Five Focusing Steps", then stop there if you're short on time. It's written for factories by a company that sells factory equipment, but the routine works for any chain of steps.
+It starts from something you may already do: profile slow code, fix the worst part, then repeat. It applies that loop to a startup and a software team, and ends with a five-step routine for finding a bottleneck, fixing it and moving on to the next. It's part 4 of a series, but you can start here. Two terms to know: "throughput" is how much gets finished in a given time, and "inventory" is work that's started but not finished.
