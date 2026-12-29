@@ -11,7 +11,7 @@ Each of these is called a **competitive alternative**. They usually fall into fo
 - **Paying a person:** an assistant, a freelancer or an agency.
 - **Using another product:** one built for this job, or a bigger one that includes it.
 
-This matters because people judge you against what they would otherwise do. If they use a spreadsheet today, being better than a rival app they've never heard of won't move them. You have to be better than the spreadsheet, by enough to be worth the switch.
+If people use a spreadsheet today, being better than a rival app they've never heard of won't move them. You have to beat the spreadsheet, by enough to be worth the switch.
 
 So don't start with a list of similar products. Start with your customers, and ask what they'd go back to if you vanished tomorrow.
 

@@ -13,7 +13,7 @@ An advantage that is hard to copy is often called a **moat**, after the water ar
 - **More users make it better:** each new person makes the product more useful for the others, as with a chat app. This is called a **network effect**.
 - **A choice others won't make:** serving a group that bigger companies think is too small to bother with.
 
-High switching costs can also keep customers with you. Be careful with that one. People who stay because they've built something useful in your product are happy. People who stay because you made it hard to leave are not, and they tell others.
+High switching costs can keep customers with you too, but don't make it hard to leave on purpose. People resent it, and they tell others.
 
 You probably don't have a lasting advantage yet. That's normal. The point is to know which one you're building.
 
@@ -39,7 +39,7 @@ It took you two days to build. Either company could do the same in about a week.
 
 **Test 2: a lower price**
 
-Either company could change its price today. It isn't even a head start.
+Either company could change its price today.
 
 **Test 3: knowing which wording gets invoices paid**
 
@@ -77,8 +77,6 @@ The small rival could do that too, but it would need about as long as you did. T
 **What do you do about it?**
 
 You use the weaker advantage to feed the stronger one. Each month, you share one thing you've learned about getting paid politely, using totals that identify nobody. The big app could work out the same facts, but you're the one the community hears them from.
-
-You still keep the import, because customers like it. You just don't count on it to protect you.
 
 ## Exercise
 

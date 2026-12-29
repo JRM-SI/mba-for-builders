@@ -10,7 +10,7 @@ But saying yes costs you too. Every hour you spend on one thing is an hour you c
 
 A yes also keeps costing you. A new feature needs fixing, explaining and supporting for as long as it exists.
 
-Saying no to bad ideas is easy, and it doesn't count for much. The noes that shape a business turn down good ideas that don't fit. Ask three questions:
+Saying no to bad ideas is easy. The hard part is turning down good ideas that don't fit. Ask three questions:
 
 - Does it help the group we chose?
 - Does it strengthen the reason they pick us?
@@ -28,11 +28,10 @@ So careful API designers keep things small. They leave something out until they'
 
 **Made-up example.** The people, requests and numbers here are invented.
 
-You have 30 hours a month to work on the invoice reminder tool. Four ideas are waiting:
+You have 30 hours a month to work on the invoice reminder tool. Three ideas are waiting:
 
 - **Team accounts:** a small agency offers to pay $100 a month if you build them.
 - **Friendlier reminder wording:** designers keep asking for more ways to sound polite.
-- **Text message reminders:** a few customers have suggested them.
 - **Creating invoices:** then people wouldn't need another app.
 
 The agency's offer is tempting. It's worth as much as five designers: 5 × $20 = $100. And it's real money, while the others are hopes.
@@ -45,7 +44,6 @@ Include a year of looking after each one.
 | --- | --- | --- | --- | --- |
 | Team accounts | 60 | 4 | 60 + 12 × 4 | 108 |
 | Friendlier wording | 20 | 1 | 20 + 12 × 1 | 32 |
-| Text messages | 30 | 2 | 30 + 12 × 2 | 54 |
 | Creating invoices | 120 | 6 | 120 + 12 × 6 | 192 |
 
 **Step 2: estimate what each brings in**
@@ -56,14 +54,13 @@ You guess how many extra $20 customers each idea would win or keep. To keep it s
 | --- | --- | --- | --- | --- |
 | Team accounts | 1 agency | 1 × $100 × 12 | $1,200 | $1,200 ÷ 108 = about $11 |
 | Friendlier wording | 8 designers | 8 × $20 × 12 | $1,920 | $1,920 ÷ 32 = **$60** |
-| Text messages | 3 designers | 3 × $20 × 12 | $720 | $720 ÷ 54 = about $13 |
 | Creating invoices | 10 designers | 10 × $20 × 12 | $2,400 | $2,400 ÷ 192 = $12.50 |
 
 Creating invoices brings in the most money, but it would take four months to build: 120 ÷ 30 = 4. The wording brings in the most for each hour.
 
 **Step 3: check the guess that matters**
 
-The 8 designers are a guess. What if it's only 4? Then the wording brings in 4 × $20 × 12 = $960, and $960 ÷ 32 = $30 for each hour. That's still more than double any of the others.
+The 8 designers are a guess. What if it's only 4? Then the wording brings in 4 × $20 × 12 = $960, and $960 ÷ 32 = $30 for each hour. That's still more than double either of the others.
 
 **Step 4: ask the three questions**
 
@@ -71,7 +68,6 @@ The 8 designers are a guess. What if it's only 4? Then the wording brings in 4 �
 | --- | --- | --- | --- |
 | Team accounts | No | No | No, for now |
 | Friendlier wording | Yes | Yes | **Yes** |
-| Text messages | A little | No, they could feel pushier | No |
 | Creating invoices | Yes | No, the big app already does it | No |
 
 Team accounts would take two months to build: 60 ÷ 30 = 2. You'd be spending those months on a group you decided not to serve yet, while designers waited for the thing they asked for. That's the opportunity cost of the agency's $100.
@@ -80,11 +76,11 @@ The wording takes 20 of this month's 30 hours. The other 10 go to fixing problem
 
 **Step 5: say it kindly**
 
-> Thanks for the offer. I'm building this for designers who work alone, so I won't be adding team accounts this year. I don't want to keep you waiting for something that isn't coming. If that changes, would you like me to let you know?
+> Thanks for the offer. I'm building this for designers who work alone, so I won't be adding team accounts this year. If that changes, would you like me to let you know?
 
 **Step 6: write down what would change your mind**
 
-"I'll look at team accounts again if five agencies ask and I know where to find more." Now it's a decision, and you don't have to argue with yourself about it every week.
+"I'll look at team accounts again if five agencies ask and I know where to find more." Until then, you don't have to keep reopening the question.
 
 ## Exercise
 
@@ -108,4 +104,4 @@ Keep your statement. It's what you'll take away from week 3, and you'll use it a
 
 **[Product strategy means saying no](https://www.intercom.com/blog/product-strategy-means-saying-no) by Des Traynor, for Intercom** (free article, July 2013)
 
-It lists twelve common arguments for adding a feature, such as "it'll only take a few minutes", and answers each one. Read it with your own list of ideas beside you and see which arguments you've been using. It's stricter than this module: it says never to answer "maybe" or "later". It's written for product teams, so a few of the arguments won't apply if you work alone. Intercom sells customer support software, but the article isn't about that.
+It lists twelve common arguments for adding a feature, such as "it'll only take a few minutes", and answers each one. Read it with your own list of ideas beside you and see which arguments you've been using. It's stricter than this module: it says never to answer "maybe" or "later". It's written for product teams, so a few of the arguments won't apply if you work alone.
