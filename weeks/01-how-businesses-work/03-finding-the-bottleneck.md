@@ -74,4 +74,4 @@ Keep this page. It's what you'll take away from week 1, and you'll use it again 
 
 **[Theory of Constraints in Colour](https://hackernoon.com/theory-of-constraints-in-colour-187291015327) by Andrey Salomatin** (free article)
 
-It starts from something you may already do: profile slow code, fix the worst part, then repeat. It applies that loop to a startup and a software team, and ends with a five-step routine for finding a bottleneck, fixing it and moving on to the next. It's part 4 of a series, but you can start here. Two terms to know: "throughput" is how much gets finished in a given time, and "inventory" is work that's started but not finished.
+It starts from something you may already do: profile slow code, fix the worst part, then repeat. It applies that loop to a startup and a software team, and ends with a five-step routine for finding a bottleneck, fixing it and moving on to the next. It's part 4 of a series. The author suggests starting with part 1, but this part explains enough to read on its own. Two terms to know: "throughput" is how much gets finished in a given time, and "inventory" is work that's started but not finished.
