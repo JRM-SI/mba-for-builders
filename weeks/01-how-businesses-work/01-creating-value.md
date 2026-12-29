@@ -1,7 +1,5 @@
 # Creating value
 
-> **Status: draft.** The link in "Best resource" still needs checking.
-
 ## Core idea
 
 **People pay when the result is worth more to them than everything they give up to get it.**
@@ -86,8 +84,6 @@ Keep your note. You'll use it again in [week 12](../12-funding-and-next-steps/RE
 
 ## Best resource
 
-**"How to Make Wealth" by Paul Graham** (essay)
+**[How to Make Wealth](https://paulgraham.com/wealth.html) by Paul Graham** (free essay, May 2004)
 
-TODO: verify link
-
-It is written by a programmer and makes the case that wealth comes from making things people want, which is the idea behind this module.
+A programmer explains why businesses earn money by making things people want. It's long, so start with the section "Money Is Not Wealth", which is closest to this module. The salary figures are old, and you don't need to accept its case for working extreme hours to get the main point.
