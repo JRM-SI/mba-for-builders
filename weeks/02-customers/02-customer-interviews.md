@@ -56,7 +56,6 @@ You want to test your guess that chasing late invoices costs Priya 3 hours a mon
 | --- | --- |
 | It takes 3 hours a month | It took 2 hours last month |
 | The problem is lost time | The bigger problem is feeling pushy |
-| Typing in clients is fine | The clients are already in a spreadsheet |
 
 Redo the sums with the new number. Priya spends 2 hours, and your tool would cut that to 1. That saves 1 × $40 = $40 a month, not the $80 you guessed. After the $20 price, Priya is $20 a month better off, not $60.
 
