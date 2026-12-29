@@ -12,7 +12,7 @@ For typos, broken links or confusing sentences, open a pull request and say what
 
 ## Write a module
 
-1. Pick a module marked "not written yet" in the `weeks/` folder.
+1. Pick a module marked "not written yet" in the `weeks/` folder. If there are none, you can improve an existing module or suggest a new one, as described below.
 2. Open an issue to say you're working on it, so two people don't write the same one.
 3. Fill in the five parts. The headings are already there.
 4. Work through the checklist in [CLAUDE.md](CLAUDE.md#before-you-call-a-module-finished).
