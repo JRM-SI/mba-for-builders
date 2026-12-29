@@ -1,7 +1,5 @@
 # Business models
 
-> **Status: draft.** The link in "Best resource" still needs checking.
-
 ## Core idea
 
 **The same product can be a good or bad business depending on who pays you, for what and how often.** Those three choices are the heart of your **business model**: the way your business brings in money.
@@ -81,6 +79,6 @@ Keep your sentence and your riskiest guess. You'll need them in the next module,
 
 ## Best resource
 
-**"The SaaS business model" from Stripe Atlas** (guide)
+**[The SaaS business model](https://stripe.com/guides/atlas/business-of-saas) by Patrick McKenzie, for Stripe Atlas** (free guide)
 
-TODO: verify link
+It explains how subscription software makes money, from someone who has built and sold it. Read "The fundamental equation of SaaS" and "Implications of the SaaS business model" first. They show why growth stops when customers keep leaving, as in the example above. SaaS means software people pay to access online, usually by subscription. Stripe sells payment tools for these businesses, so expect a view that favours subscriptions.

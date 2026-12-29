@@ -1,7 +1,5 @@
 # Finding the bottleneck
 
-> **Status: draft.** The link in "Best resource" still needs checking.
-
 ## Core idea
 
 **At any moment, one step usually limits how much your whole business can do. Work on that step first, because improving the others changes little.**
@@ -74,6 +72,6 @@ Keep this page. It's what you'll take away from week 1, and you'll use it again 
 
 ## Best resource
 
-**"Theory of Constraints" from Lean Production** (guide)
+**[Theory of Constraints](https://www.leanproduction.com/theory-of-constraints/) from Lean Production** (free guide)
 
-TODO: verify link
+It lays out a five-step routine for finding a bottleneck, fixing it and moving on to the next. Read "Core Concept" and "The Five Focusing Steps", then stop there if you're short on time. It's written for factories by a company that sells factory equipment, but the routine works for any chain of steps.
