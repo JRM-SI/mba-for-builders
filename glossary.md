@@ -14,7 +14,17 @@ Add each term when the module that introduces it is written, in this format:
 
 **Business model**: the way a business brings in money: who pays, for what and how often. See [Business models](weeks/01-how-businesses-work/02-business-models.md).
 
+**Competitive alternative**: something customers would do if you didn't exist, such as using a spreadsheet, paying a person or putting up with the problem. See [Understanding competitors](weeks/03-strategy/01-understanding-competitors.md).
+
+**Moat**: an advantage that competitors can't easily copy, or won't, even when they can see it. See [Lasting advantages](weeks/03-strategy/02-lasting-advantages.md).
+
+**Network effect**: when each new person who uses a product makes it more useful for the others. See [Lasting advantages](weeks/03-strategy/02-lasting-advantages.md).
+
+**Opportunity cost**: what you give up by choosing one option over the next best one. See [Saying no](weeks/03-strategy/03-saying-no.md).
+
 **Recurring revenue**: money that comes in again and again from the same customers, such as monthly subscriptions. See [Business models](weeks/01-how-businesses-work/02-business-models.md).
+
+**Strategy**: a small set of choices: who you serve, why they pick you and what you'll leave out. See [Saying no](weeks/03-strategy/03-saying-no.md).
 
 **Switching cost**: what it takes to move from what you do now to something new, such as setup time, learning and risk. See [Creating value](weeks/01-how-businesses-work/01-creating-value.md).
 
