@@ -87,4 +87,4 @@ Keep your page. You'll use it in [Choosing who to serve](03-choosing-who-to-serv
 
 **[How to Talk to Users](https://ericmigi.com/blog/startup-school-how-to-talk-to-users/) by Eric Migicovsky** (free video, July 2019)
 
-This talk on interviewing users comes from the founder of Pebble and Beeper, and is based on *The Mom Test*, a book about the same problem. Read the author's short note on the page too. They admit they rarely use this method and mostly build things they want themselves. That can work, but only if enough other people want the same thing.
+This talk on interviewing users comes from someone who builds products, including Pebble and Beeper. It is based on *The Mom Test*, a book about the same problem. Read the author's short note on the page too. They admit they rarely use this method and mostly build things they want themselves. That can work, but only if enough other people want the same thing.
