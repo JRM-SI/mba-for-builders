@@ -79,6 +79,7 @@ details[open] > summary .chev { transform: rotate(180deg); }
 .site-footer { background: var(--navy); border-top: 1px solid #2b4a60; color: var(--on-navy); font-size: .95rem; }
 .site-footer .wide { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-top: 1.75rem; padding-bottom: 1.75rem; }
 .site-footer p { margin: 0; line-height: 2.2; }
+.site-footer .made-with { display: block; padding-top: 0; line-height: 1.6; }
 .site-footer a { color: #fff; }
 .site-footer a:hover { color: var(--sky); }
 

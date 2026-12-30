@@ -130,7 +130,7 @@ Then open [week 1](weeks/01-how-businesses-work/README.md). There's nothing to i
 
 **Do I need to know any business or maths?** No. Terms are explained when they first come up, and there's a [glossary](glossary.md). The maths is mostly arithmetic, and the examples show every step.
 
-**Can I trust it?** Check it. The course is a complete first draft, and it needs more readers. The writing rules are public in [CLAUDE.md](CLAUDE.md): no invented links, no numbers without a source, and made-up examples are labelled. Tax, law and funding rules vary by country, so check with a professional before you act.
+**Can I trust it?** Check it. The course is a complete first draft. In December 2026, with Claude's help, we opened every recommended resource and went through the maths in every worked example. No business expert has reviewed it yet, and there hasn't been much reader feedback. The writing rules are public in [CLAUDE.md](CLAUDE.md): no invented links, no numbers without a source, and made-up examples are labelled. Tax, law and funding rules vary by country, so check with a professional before you act.
 
 ## Help make it better
 
