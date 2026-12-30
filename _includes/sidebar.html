@@ -1,0 +1,25 @@
+<nav class="side" aria-label="Course weeks">
+<p>The 12 weeks</p>
+<ol>
+{% for item in site.data.pages -%}
+{%- assign p = item.path | split: "/" -%}
+{%- if p[0] == "weeks" and p[2] == "README.md" -%}
+{%- assign w = site.pages | where: "path", item.path | first -%}
+{%- assign t = w.title | split: ": " -%}
+<li{% if p[1] == include.folder %} class="open"{% endif %}><a href="{{ w.url | relative_url }}"{% if item.path == page.path %} aria-current="page"{% endif %}><span>{{ t[0] | remove: "Week " }}</span>{{ t[1] }}</a>
+{%- if p[1] == include.folder %}
+<ul>
+{% for lesson in site.data.pages -%}
+{%- assign q = lesson.path | split: "/" -%}
+{%- if q[1] == include.folder and q[2] != "README.md" -%}
+{%- assign l = site.pages | where: "path", lesson.path | first -%}
+<li><a href="{{ l.url | relative_url }}"{% if lesson.path == page.path %} aria-current="page"{% endif %}>{{ l.title }}</a></li>
+{% endif -%}
+{%- endfor -%}
+</ul>
+{% endif -%}
+</li>
+{% endif -%}
+{%- endfor -%}
+</ol>
+</nav>
