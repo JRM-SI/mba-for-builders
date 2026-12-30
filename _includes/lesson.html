@@ -1,0 +1,46 @@
+{%- comment -%}
+Lays out one lesson. The words come from the Markdown file. This file splits
+the rendered lesson at its "##" headings so each part can have its own look.
+{%- endcomment -%}
+{%- assign chunks = include.content | replace: '<table>', '<div class="scroll"><table>' | replace: '</table>', '</table></div>' | split: '<h2 id="' -%}
+{{ chunks | first }}
+{%- assign lessons = 0 -%}{%- assign number = 0 -%}
+{%- for item in site.data.pages -%}
+  {%- assign p = item.path | split: "/" -%}
+  {%- if p[1] == include.folder and p[2] != "README.md" -%}
+    {%- assign lessons = lessons | plus: 1 -%}
+    {%- if item.path == page.path -%}{%- assign number = lessons -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if number > 0 %}
+<p class="count">Lesson {{ number }} of {{ lessons }} this week</p>
+{%- endif %}
+{% capture toc -%}
+<ol>{% for chunk in chunks offset: 1 %}<li><a href="#{{ chunk | split: '"' | first }}">{{ chunk | split: '</h2>' | first | split: '">' | last }}</a></li>{% endfor %}</ol>
+{%- endcapture -%}
+<details class="toc-phone"><summary>On this page <svg class="chev" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M4 7l5 5 5-5"/></svg></summary>{{ toc }}</details>
+{% for chunk in chunks offset: 1 -%}
+{%- assign id = chunk | split: '"' | first -%}
+{%- assign halves = chunk | split: '</h2>' -%}
+<section class="part {{ id }}" id="{{ id }}">
+<h2>{{ halves[0] | split: '">' | last }}</h2>
+{% comment %} A bold line on its own acts as a small heading inside the example. {% endcomment -%}
+{%- if id == "worked-example" -%}
+  {%- assign paras = halves[1] | split: '</p>' -%}
+  {%- for para in paras -%}
+    {%- assign tail = para | slice: -9, 9 -%}
+    {%- assign bolds = para | split: '<p><strong>' -%}
+    {%- assign strongs = para | split: '<strong>' -%}
+    {%- assign last_bold = strongs | last -%}
+    {%- assign after = bolds | last -%}
+    {%- if tail == '</strong>' and bolds.size > 1 and last_bold == after -%}
+      {{ para | replace: '<p><strong>', '<p class="step"><strong>' }}</p>
+    {%- elsif forloop.last -%}{{ para }}
+    {%- else -%}{{ para }}</p>
+    {%- endif -%}
+  {%- endfor -%}
+{%- else -%}
+{{ halves[1] }}
+{%- endif %}
+</section>
+{% endfor -%}
