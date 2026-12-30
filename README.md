@@ -106,7 +106,7 @@ Every module has the same five parts, so you always know where you are:
 
 1. **Core idea**: one idea, explained simply
 2. **Builder analogy**: a link to something you already know
-3. **Worked example**: a small case from start to finish, with every step of the maths
+3. **Worked example**: a small case from start to finish, with the main steps of the maths
 4. **Exercise**: one task to do on your own project
 5. **Best resource**: one free thing worth reading, watching or using next
 
@@ -128,7 +128,7 @@ Then open [week 1](weeks/01-how-businesses-work/README.md). There's nothing to i
 
 **Do I need a project?** No. Every exercise has a version for readers without one.
 
-**Do I need to know any business or maths?** No. Terms are explained when they first come up, and there's a [glossary](glossary.md). The maths is mostly arithmetic, and the examples show every step.
+**Do I need to know any business or maths?** No. Terms are explained when they first come up, and there's a [glossary](glossary.md). The maths is mostly arithmetic, and the examples show the main steps.
 
 **Can I trust it?** Check it. The course is a complete first draft. In December 2026, with Claude's help, we opened every recommended resource and went through the maths in every worked example. No business expert has reviewed it yet, and there hasn't been much reader feedback. The writing rules are public in [CLAUDE.md](CLAUDE.md): no invented links, no numbers without a source, and made-up examples are labelled. Tax, law and funding rules vary by country, so check with a professional before you act.
 
