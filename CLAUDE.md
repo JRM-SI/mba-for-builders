@@ -4,7 +4,9 @@ Instructions for anyone, human or AI, writing in this repo.
 
 ## What this is
 
-A free, open source, 12-week MBA written in Markdown. There is no app and no build step: the writing is the product.
+A free, open source, 12-week MBA written in Markdown. There is no app and nothing to build: the writing is the product.
+
+GitHub Pages turns the same Markdown files into a website, so people can find lessons through search. The files stay the only source. Never copy a lesson into a separate web page.
 
 ## Who it is for
 
@@ -72,5 +74,7 @@ This rule has no exceptions.
 
 - Agree changes to the course outline or folder structure with the maintainer before making them.
 - Use lowercase, hyphenated file and folder names, such as `unit-economics.md`.
+- When you add, rename or remove a module or week, update its entry in `_data/pages.yml`. That file holds the title and description search engines show. The same rules apply there: plain words, and nothing the page doesn't deliver.
+- Avoid renaming files once they're published. The file name is part of the page's web address, so a rename breaks links from other sites.
 - Use relative links between files in the repo, and check that they work.
 - Taxes, law and fundraising rules vary by country. Say which country an example assumes, and tell readers to check with a professional before acting.

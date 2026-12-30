@@ -17,7 +17,8 @@ For typos, broken links or confusing sentences, open a pull request and say what
 3. Fill in the five parts. The headings are already there.
 4. Work through the checklist in [CLAUDE.md](CLAUDE.md#before-you-call-a-module-finished).
 5. Remove the status line and add any new business terms to the [glossary](glossary.md).
-6. Open a pull request.
+6. Add the module to `_data/pages.yml`, or check that its entry still fits. This sets the title and description search engines show.
+7. Open a pull request.
 
 ## Suggest a new module or a change to the outline
 

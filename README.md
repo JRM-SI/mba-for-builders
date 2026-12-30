@@ -114,7 +114,7 @@ Allow about two to four hours a week, most of it spent on the exercises.
 
 ## Get started
 
-Read it here on GitHub, or clone it and keep your answers next to the lessons:
+Read it online, or clone it and keep your answers next to the lessons:
 
 ```sh
 git clone https://github.com/JRM-SI/mba-for-builders.git
