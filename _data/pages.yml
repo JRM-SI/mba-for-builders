@@ -1,0 +1,206 @@
+# The title and description search engines show for each page of the website.
+# The heading readers see still comes from the Markdown file itself.
+#
+# The order here is the order of the "Previous" and "Next" links on lessons.
+# When you add a module, add it here too. Aim for a title under 50 characters,
+# worded the way someone would search, and a description under 160.
+
+- path: README.md
+  title: "Free MBA for Developers and Founders"
+  description: "A free, open source, 12-week business course for developers, founders and indie hackers. 36 short modules in plain language, built around your own project."
+
+- path: glossary.md
+  title: "Business Terms Explained for Developers"
+  description: "Business terms in plain words, from break-even to willingness to pay. Each one links to a free lesson that explains it with a worked example."
+
+- path: weeks/01-how-businesses-work/README.md
+  title: "How Businesses Work, Explained for Developers"
+  description: "How a business makes something people want, gets paid for it and keeps going. Week 1 of a free business course for developers, founders and indie hackers."
+
+- path: weeks/01-how-businesses-work/01-creating-value.md
+  title: "What Makes a Product Worth Paying For?"
+  description: "People pay when the result is worth more to them than everything they give up to get it. Learn how to check that for your own product, with a worked example."
+
+- path: weeks/01-how-businesses-work/02-business-models.md
+  title: "How to Choose a Business Model for Your App"
+  description: "Who pays you, for what, and how often? Learn how those three choices make the same product a good or bad business, then pick a model to test."
+
+- path: weeks/01-how-businesses-work/03-finding-the-bottleneck.md
+  title: "How to Find the Bottleneck in Your Business"
+  description: "One step usually limits how much your whole business can do. Learn how to find it and work on it first, with a worked example and a one-page exercise."
+
+- path: weeks/02-customers/README.md
+  title: "How to Understand Your Customers"
+  description: "Find out who you are building for and what they need. Three free lessons for developers on problems, customer interviews and choosing who to serve."
+
+- path: weeks/02-customers/01-problems-worth-solving.md
+  title: "How to Tell If a Startup Idea Is Worth Building"
+  description: "A problem is worth solving when people already spend time, money or effort coping with it. Learn how to check your idea before you build it."
+
+- path: weeks/02-customers/02-customer-interviews.md
+  title: "How to Do Customer Interviews"
+  description: "Ask people what they have already done, not what they think of your idea. Learn how to get the truth from customer interviews instead of polite answers."
+
+- path: weeks/02-customers/03-choosing-who-to-serve.md
+  title: "How to Choose Your First Target Customers"
+  description: "Start with one small group who have the problem badly and whom you can reach. Learn how to choose your first customer segment, with a worked example."
+
+- path: weeks/03-strategy/README.md
+  title: "Business Strategy for Developers and Founders"
+  description: "Decide where you will compete and what you will leave out. Three free lessons on competitors, lasting advantages and saying no, in plain language."
+
+- path: weeks/03-strategy/01-understanding-competitors.md
+  title: "How to Do a Competitor Analysis"
+  description: "Your real competition is whatever customers would do if you didn't exist. Learn how to compare the alternatives on one page, with a worked example."
+
+- path: weeks/03-strategy/02-lasting-advantages.md
+  title: "How to Build a Lasting Competitive Advantage"
+  description: "An advantage lasts only if competitors can't easily copy it, or won't. Learn how to tell a lasting advantage from a head start, and test your own."
+
+- path: weeks/03-strategy/03-saying-no.md
+  title: "How to Decide What Not to Build"
+  description: "Strategy is also what you leave out. Learn how to say no to features and requests, so you have time to do the important things well."
+
+- path: weeks/04-pricing/README.md
+  title: "How to Price a Product: Free Pricing Lessons"
+  description: "Set a price you can explain and change it with confidence. Three free lessons for developers on value-based pricing, plans and raising prices."
+
+- path: weeks/04-pricing/01-pricing-on-value.md
+  title: "How to Price Your SaaS Product"
+  description: "Set your price by what the result is worth to the customer, not what it cost you to make. Work through value-based pricing with a step-by-step example."
+
+- path: weeks/04-pricing/02-plans-and-packages.md
+  title: "How to Design SaaS Pricing Plans"
+  description: "How many pricing plans do you need, and what goes in each one? Learn how to build plans around kinds of customer instead of piles of features."
+
+- path: weeks/04-pricing/03-raising-prices.md
+  title: "How to Raise Your SaaS Prices"
+  description: "When and how should you charge more? Learn how to test a higher price on new customers first, then plan the change for existing ones."
+
+- path: weeks/05-marketing/README.md
+  title: "Marketing for Developers"
+  description: "Help the right people find you and understand what you offer. Three free lessons on positioning, choosing a channel and turning visitors into customers."
+
+- path: weeks/05-marketing/01-positioning.md
+  title: "Product Positioning for Developers"
+  description: "People should be able to tell in seconds what your product is, who it's for and why they'd pick it. Learn how to write your positioning and test it."
+
+- path: weeks/05-marketing/02-choosing-a-channel.md
+  title: "How to Get Your First Users: Pick One Channel"
+  description: "Launched and nobody came? Learn how to pick one marketing channel where your customers already spend time and test it properly, with a worked example."
+
+- path: weeks/05-marketing/03-visitor-to-customer.md
+  title: "How to Turn Website Visitors Into Customers"
+  description: "People visit, then leave. Learn how to map each step from arriving to paying, find where the right people get stuck and choose one fix."
+
+- path: weeks/06-sales/README.md
+  title: "Sales for Developers and Founders"
+  description: "Talk to possible customers and help the right ones buy. Three free lessons on finding leads, running sales calls and handling objections."
+
+- path: weeks/06-sales/01-finding-leads.md
+  title: "How to Find Your First Sales Leads"
+  description: "Make a short list of real people who clearly have the problem, then write to each one as a person. Learn how, with a worked example."
+
+- path: weeks/06-sales/02-sales-calls.md
+  title: "How to Run a Sales Call If You Hate Selling"
+  description: "A good sales call helps someone decide whether your product is right for them. Learn how to ask and listen, then write a one-page plan for your next call."
+
+- path: weeks/06-sales/03-handling-objections.md
+  title: "How to Handle Sales Objections"
+  description: "What do you do when someone says \"not yet\" or \"too expensive\"? Learn how to find out what's behind an objection before you answer it."
+
+- path: weeks/07-accounting/README.md
+  title: "Accounting Basics for Developers"
+  description: "Read the three basic reports that show how a business is doing: profit and loss, balance sheet and cash flow. Free lessons in plain language."
+
+- path: weeks/07-accounting/01-profit-and-loss.md
+  title: "Profit and Loss Statement Explained Simply"
+  description: "A P&L adds up what you earned, takes away what it cost you and shows what's left. Learn how to read one and write your own, with every step shown."
+
+- path: weeks/07-accounting/02-balance-sheet.md
+  title: "Balance Sheet Explained Simply"
+  description: "A balance sheet lists what your business owns and owes on one day. Learn how to read one and write your own, with a step-by-step worked example."
+
+- path: weeks/07-accounting/03-cash-flow.md
+  title: "Cash Flow vs Profit: What's the Difference?"
+  description: "A profitable business can still run out of money. Learn how cash flow differs from profit and write a three-month cash forecast, step by step."
+
+- path: weeks/08-finance/README.md
+  title: "Startup Finance Basics for Developers"
+  description: "Use your numbers to see whether the business can work. Three free lessons on profit per customer, break-even and runway, with every step of the maths."
+
+- path: weeks/08-finance/01-profit-per-customer.md
+  title: "Unit Economics: Profit per Customer Explained"
+  description: "Do you make or lose money on each customer? Work out what a customer is worth and what it costs to win one, with every step of the maths."
+
+- path: weeks/08-finance/02-break-even.md
+  title: "How to Calculate Your Break-Even Point"
+  description: "Divide your monthly running costs by what each customer leaves you. Learn how to work out how many customers you need, with a worked example."
+
+- path: weeks/08-finance/03-runway.md
+  title: "How to Calculate Startup Runway and Burn"
+  description: "How long until the money runs out? Learn how to work out your burn and runway, and when to set an alert, with every step of the maths."
+
+- path: weeks/09-data-and-decisions/README.md
+  title: "Using Data to Make Business Decisions"
+  description: "Use evidence to make better choices without drowning in numbers. Three free lessons on useful metrics, experiments and deciding with uncertainty."
+
+- path: weeks/09-data-and-decisions/01-useful-metrics.md
+  title: "Which Startup Metrics Should You Track?"
+  description: "A number is worth watching if a change in it would change what you do next. Learn how to avoid vanity metrics and choose your one number."
+
+- path: weeks/09-data-and-decisions/02-experiments.md
+  title: "How to Test a Business Idea Before You Commit"
+  description: "Test an idea in a small way, and decide what result would change your mind before you look. Learn how to plan an experiment you can start this week."
+
+- path: weeks/09-data-and-decisions/03-deciding-with-uncertainty.md
+  title: "How to Make Decisions With Uncertainty"
+  description: "When you can't know the answer, ask how bad it would be to be wrong and how easily you could undo it. A practical method, with a worked example."
+
+- path: weeks/10-operations/README.md
+  title: "Business Operations for Small Teams"
+  description: "Make the everyday work reliable without doing it all by hand. Three free lessons on repeatable processes, capacity, and whether to build or buy."
+
+- path: weeks/10-operations/01-repeatable-processes.md
+  title: "How to Document a Business Process"
+  description: "Write down how you do a job so it goes well every time and someone else could do it. Learn how to document a process on one page, with a worked example."
+
+- path: weeks/10-operations/02-capacity.md
+  title: "Capacity Planning for Small Teams"
+  description: "How much work can you handle before things slip? Learn how to find your limit and leave enough spare time, with a worked example."
+
+- path: weeks/10-operations/03-build-or-buy.md
+  title: "Build vs Buy: How to Decide"
+  description: "Should you build it yourself or pay for it? Learn when each one makes sense, count the real cost and make one build-or-buy decision."
+
+- path: weeks/11-people/README.md
+  title: "Hiring and Managing People for Founders"
+  description: "Bring in help and work well together. Three free lessons for developers and founders on your first hire, delegating and incentives."
+
+- path: weeks/11-people/01-first-hire.md
+  title: "When to Make Your First Hire"
+  description: "Doing everything yourself? Learn when you need help, what to hand over and how to check you can afford it, then describe your first hire on one page."
+
+- path: weeks/11-people/02-delegating.md
+  title: "How to Delegate Without Micromanaging"
+  description: "Hand over the result you want and the limits, not a list of keystrokes. Learn how to delegate work without losing track of it."
+
+- path: weeks/11-people/03-incentives.md
+  title: "How Incentives Work and Why They Backfire"
+  description: "People do more of what gets rewarded, which isn't always what you hoped for. Learn how to check a reward before it goes wrong, with a worked example."
+
+- path: weeks/12-funding-and-next-steps/README.md
+  title: "Startup Funding and Business Planning"
+  description: "Decide how to pay for growth and pull the whole course together. Three free lessons on funding options, negotiation and a one-page business plan."
+
+- path: weeks/12-funding-and-next-steps/01-funding-options.md
+  title: "Startup Funding Options: Should You Raise?"
+  description: "All money has a cost. Compare the common ways to fund a startup, what you'd owe or give up for each, and whether money is really the problem."
+
+- path: weeks/12-funding-and-next-steps/02-negotiation.md
+  title: "How to Negotiate a Business Deal"
+  description: "Find out what each side really needs and what each would do without a deal. Learn how to prepare for a negotiation, with a worked example."
+
+- path: weeks/12-funding-and-next-steps/03-one-page-business-plan.md
+  title: "How to Write a One-Page Business Plan"
+  description: "A useful plan fits on one page and shows how your choices depend on each other. See a full example, learn how to test it, then write your own."

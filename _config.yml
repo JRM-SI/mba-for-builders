@@ -1,0 +1,38 @@
+# Settings for the course website. GitHub Pages reads this file and turns the
+# Markdown in this repo into a site. There is nothing to install or run.
+
+title: MBA for Builders
+repository: JRM-SI/mba-for-builders
+
+# If the site ever moves to its own domain, change these two lines.
+url: https://jrm-si.github.io
+baseurl: /mba-for-builders
+
+# Page addresses end in a folder name instead of ".html".
+permalink: pretty
+
+# Read Markdown the way GitHub does, so pages look the same in both places.
+markdown: CommonMarkGhPages
+commonmark:
+  options: [UNSAFE, FOOTNOTES]
+  extensions: [table, strikethrough, autolink, tagfilter]
+
+plugins:
+  - jekyll-sitemap
+
+# The banner images live in .github, which Jekyll skips unless told not to.
+include:
+  - .github
+
+# Publish only the finished pages, not a second copy of each Markdown file.
+optional_front_matter:
+  remove_originals: true
+readme_index:
+  remove_originals: true
+
+# These are for people working on the course, not reading it.
+exclude:
+  - CLAUDE.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - templates
