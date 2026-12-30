@@ -20,10 +20,6 @@ commonmark:
 plugins:
   - jekyll-sitemap
 
-# The banner images live in .github, which Jekyll skips unless told not to.
-include:
-  - .github
-
 # Publish only the finished pages, not a second copy of each Markdown file.
 optional_front_matter:
   remove_originals: true
