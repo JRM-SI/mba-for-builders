@@ -8,6 +8,16 @@ repository: JRM-SI/mba-for-builders
 url: https://jrm-si.github.io
 baseurl: /mba-for-builders
 
+# Counts visits with GoatCounter, without cookies. This is the code you chose
+# when signing up: "example" if your address is example.goatcounter.com.
+# Leave it empty to count nothing.
+goatcounter: ""
+
+# The link to the feedback form, such as https://tally.so/r/abc123. The page
+# someone came from is added to the link as "lesson". Leave it empty to send
+# people to GitHub issues instead.
+feedback_form: ""
+
 # Page addresses end in a folder name instead of ".html".
 permalink: pretty
 
@@ -31,4 +41,5 @@ exclude:
   - CLAUDE.md
   - CONTRIBUTING.md
   - LICENSE
+  - scripts
   - templates

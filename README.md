@@ -12,7 +12,7 @@
 A free, open source, 12-week business course for developers, founders and indie hackers.<br>
 36 short modules in plain language, built around your own project.
 
-[**Start week 1**](weeks/01-how-businesses-work/README.md) · [See the course](#the-course) · [Jump to your problem](#start-with-the-problem-you-have) · [Glossary](glossary.md) · [Contribute](CONTRIBUTING.md)
+[**Start week 1**](weeks/01-how-businesses-work/README.md) · [See the course](#the-course) · [Jump to your problem](#start-with-the-problem-you-have) · [Workbook](workbook.md) · [Glossary](glossary.md) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -36,7 +36,7 @@ Comparisons only go so far, so each module also tells you where its own one stop
 
 ## What you'll finish with
 
-You do one exercise in each module, on your own project. In week 12 you put the answers together into a one-page business plan. Here's part of one:
+You do one exercise in each module, on your own project. In week 12 you put the answers together into a one-page business plan. The [workbook](workbook.md) gives you one place to write them down, with a [spreadsheet](assets/workbook.xlsx) for the sums. Here's part of one:
 
 > **Payment reminders for designers** *(made-up example)*
 >
@@ -114,7 +114,7 @@ Allow about two to four hours a week, most of it spent on the exercises.
 
 ## Get started
 
-Read it online, or clone it and keep your answers next to the lessons:
+Read it online, or clone it and fill in the [workbook](workbook.md) next to the lessons:
 
 ```sh
 git clone https://github.com/JRM-SI/mba-for-builders.git
