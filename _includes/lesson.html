@@ -42,5 +42,8 @@ the rendered lesson at its "##" headings so each part can have its own look.
 {%- else -%}
 {{ halves[1] }}
 {%- endif %}
+{%- if id == "exercise" %}
+<p><a href="{{ '/workbook/' | relative_url }}#{{ include.week.title | slugify }}">Write your answers in the workbook</a></p>
+{%- endif %}
 </section>
 {% endfor -%}

@@ -18,7 +18,18 @@ For typos, broken links or confusing sentences, open a pull request and say what
 4. Work through the checklist in [CLAUDE.md](CLAUDE.md#before-you-call-a-module-finished).
 5. Remove the status line and add any new business terms to the [glossary](glossary.md).
 6. Add the module to `_data/pages.yml`, or check that its entry still fits. This sets the title and description search engines show.
-7. Open a pull request.
+7. Add a section for it to the [workbook](workbook.md), with a blank for each answer the exercise asks for.
+8. Open a pull request.
+
+## Automatic checks
+
+Every pull request is checked for missing parts, broken links and missing search descriptions. To run the same check yourself, you need Python 3 and nothing else:
+
+```sh
+python3 scripts/check.py
+```
+
+It can't tell whether the writing is clear or a number is right, so the checklist still matters.
 
 ## Suggest a new module or a change to the outline
 

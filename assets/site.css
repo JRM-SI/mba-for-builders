@@ -217,7 +217,8 @@ thead:not(:has(th:not(:empty))) { display: none; }
 .part .scroll table { margin: 0; }
 .number { text-align: right; }
 
-.pager { display: flex; flex-wrap: wrap; gap: .9rem; margin: 4rem -2.5rem 0; }
+.feedback { margin: 2.5rem 0 0; color: var(--muted); }
+.pager { display: flex; flex-wrap: wrap; gap: .9rem; margin: 2.5rem -2.5rem 0; }
 .pager a { flex: 1 1 14rem; padding: 1.1rem 1.25rem; border: 1px solid var(--line); font-size: 1.15rem; font-weight: 600; text-decoration: none; }
 .pager a:hover { border-color: var(--accent); }
 .pager a[rel="next"] { text-align: right; }

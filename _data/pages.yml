@@ -13,6 +13,10 @@
   title: "Business Terms Explained for Developers"
   description: "Business terms in plain words, from break-even to willingness to pay. Each one links to a free lesson that explains it with a worked example."
 
+- path: workbook.md
+  title: "Free One-Page Business Plan Workbook"
+  description: "Fill in your answers to 36 short business exercises and end up with a one-page plan. A free text file and spreadsheet for developers and founders."
+
 - path: weeks/01-how-businesses-work/README.md
   title: "How Businesses Work, Explained for Developers"
   description: "How a business makes something people want, gets paid for it and keeps going. Week 1 of a free business course for developers, founders and indie hackers."
