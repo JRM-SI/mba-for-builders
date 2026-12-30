@@ -10,7 +10,7 @@ It feels efficient to fill every hour. But work doesn't arrive evenly. You get t
 
 The closer you are to full, the longer each surprise takes to clear. The effect is small at 50% and painful at 95%.
 
-80% is a rule of thumb, not a law. If your work is very unpredictable, leave more room.
+80% is a rule of thumb, not a law. It's close to the advice for computer systems: Greg Wilson's [short article on queues](https://third-bit.com/2026/06/01/nonlinearity/) says never to aim above 80 to 85% when quick responses matter. People aren't servers, so treat it as a starting point. If your work is very unpredictable, leave more room.
 
 Once you know your limit, you can see it coming. Then you have three choices: take on less, make each piece of work smaller, or add help.
 

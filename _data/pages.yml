@@ -127,7 +127,7 @@
 
 - path: weeks/08-finance/README.md
   title: "Startup Finance Basics for Developers"
-  description: "Use your numbers to see whether the business can work. Three free lessons on profit per customer, break-even and runway, with every step of the maths."
+  description: "Use your numbers to see whether the business can work. Three free lessons on profit per customer, break-even and runway, with the main steps of the maths."
 
 - path: weeks/08-finance/01-profit-per-customer.md
   title: "Unit Economics: Profit per Customer Explained"
@@ -139,7 +139,7 @@
 
 - path: weeks/08-finance/03-runway.md
   title: "How to Calculate Startup Runway and Burn"
-  description: "How long until the money runs out? Learn how to work out your burn and runway, and when to set an alert, with every step of the maths."
+  description: "How long until the money runs out? Learn how to work out your burn and runway, and when to set an alert, with the main steps of the maths."
 
 - path: weeks/09-data-and-decisions/README.md
   title: "Using Data to Make Business Decisions"
