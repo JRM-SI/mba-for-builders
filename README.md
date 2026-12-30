@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
-  <img src=".github/assets/banner-light.png" alt="MBA for Builders. git clone your MBA. A free, open source, 12-week business course for people who ship software." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="MBA for Builders. git clone your MBA. A free, open source, 12-week business course for people who ship software." width="100%">
 </picture>
 
 # MBA for Builders
